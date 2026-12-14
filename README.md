@@ -1,14 +1,17 @@
-# Vinna Pradivta
+# Coach Vinna
 
-Situs aplikasi personal training Vinna Pradivta (panel coach + portal klien), tersambung ke spreadsheet XNK milik
-Vinna (sama dengan `xnk.web.id/vinna`), tetapi di **domain sendiri**. Gratis lewat GitHub Pages dan bisa dibuka
-tanpa sinyal.
+Personal training app for **Coach Vinna** at **https://coachvin.my.id**, powered by [XNK Coach](https://xnkcoach.id).
 
-- `/` → panel coach (masuk dengan PIN)
-- `/klien/` → portal klien (masuk dengan nomor WhatsApp). Link inilah yang dibagikan ke klien.
+- `/`: coach panel (PIN login)
+- `/klien/`: client portal (WhatsApp number login). Share this link with clients.
 
-`config.json` sudah berisi link `/exec` dan nama usaha Vinna. **PIN, data klien, harga dan jadwal tidak disimpan di
-repo ini**: semuanya ada di spreadsheet Vinna (repo ini publik).
+Since 13 Dec 2026 the data runs on the XNK Coach engine (Supabase); `config.json` holds the engine link and the business name. The same app also opens at https://app.xnkcoach.id/vinna/. No PINs or client data are stored in this repo.
+
+The site is GitHub Pages, built by the **Setup situs** workflow (`situs.yml`).
+
+---
+
+## Catatan teknis (Indonesia)
 
 ## Setup (sekali)
 
